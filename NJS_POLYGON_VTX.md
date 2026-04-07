@@ -16,4 +16,4 @@ NJS_POLYGON_VTX;
 A non-textured polygon vertex.
 ## Usage
 - [rjDrawPolygon](https://github.com/shaddatic/sa2b-render-fix/wiki/rjDrawPolygon)() Draw a non-tex polygon
-- [rjDrawPolygon3DEx]()(https://github.com/shaddatic/sa2b-render-fix/wiki/rjDrawPolygon3DEx)() Draw a non-tex 3D polygon
+- [rjDrawPolygon3DEx](https://github.com/shaddatic/sa2b-render-fix/wiki/rjDrawPolygon3DEx)() Draw a non-tex 3D polygon
