@@ -1,8 +1,7 @@
-**Home**
+### Home
 - [Home](https://github.com/shaddatic/sa2b-render-fix/wiki)
-
-**API**
-- **Ninja Draw**
-  - DrawPolygon
-  - DrawTexture
-  - DrawTextureH
+### API
+#### Ninja Draw
+- [rjDrawPolygon](https://github.com/shaddatic/sa2b-render-fix/wiki/rjDrawPolygon)
+- [rjDrawTexture]()
+- [rjDrawTextureH]()
