@@ -1,8 +1,8 @@
-The term '2D Units' refers to Ninja's [Screenspace](https://github.com/shaddatic/sa2b-render-fix/wiki/Screenspace) coordinate system. 
+The term '2D Units' refers to Ninja's screenspace coordinate system. 
 
-It is similar to the [Hardware Unit](https://github.com/shaddatic/sa2b-render-fix/wiki/Hardware-Units) system, but XY coordinates are calculated to [Screenspace](https://github.com/shaddatic/sa2b-render-fix/wiki/Screenspace), and Z/depth units match those in the [3D Unit](https://github.com/shaddatic/sa2b-render-fix/wiki/3D-Units) system.
+It is similar to the [Hardware Unit](https://github.com/shaddatic/sa2b-render-fix/wiki/Hardware-Units) system, but XY coordinates are calculated to screenspace, and Z/depth units match those in the [View Unit](https://github.com/shaddatic/sa2b-render-fix/wiki/View-Units) system.
 
-Assuming the [Screen](https://github.com/shaddatic/sa2b-render-fix/wiki/Screenspace) definition is set to fill the entire hardware screen, the X and Y position components start at the top left of the screen (`0.f`, `0.f`) and end at the bottom right (`640.f`, `480.f`), and the Z depth component ranges from the front of the screen (`0.f`) to the back of the screen (`-infinity`).
+Assuming the screen definition is set to fill the entire hardware screen, the X and Y position components start at the top left of the screen (`0.f`, `0.f`) and end at the bottom right (`640.f`, `480.f`), and the Z depth component ranges from the front of the screen (`0.f`) to the back of the screen (`-infinity`).
 
 In other words:
 - X = (`0`\~`Screen Size X`, left\~right)
