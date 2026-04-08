@@ -30,7 +30,7 @@ NJS_QUAD_TEXTURE_EX;
 &emsp;Top right texture coordinate, as a vector from the top **left** coordinate
 #### Float `vu2`, `vv2`
 &emsp;Bottom right texture coordinate, as a vector from the top **right** coordinate
-#### Uint32 `dmy`[2]
+#### Uint32 `dmy2`[2]
 &emsp;Padding
 ## Description
 A parallelogram quad texture structure.
