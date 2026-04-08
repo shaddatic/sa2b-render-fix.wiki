@@ -6,6 +6,10 @@ void rjDrawPolygon( const NJS_POLYGON_VTX* polygon, Int count, Int trans )
 ```c
 void (*DrawPolygon)( const NJS_POLYGON_VTX* polygon, Int count, Int trans )
 ```
+### Ninja
+```c
+void njDrawPolygon( NJS_POLYGON_VTX* polygon, Int count, Int trans )
+```
 ## Parameters
 #### const [NJS_POLYGON_VTX](https://github.com/shaddatic/sa2b-render-fix/wiki/NJS_POLYGON_VTX)\* `polygon`
 &emsp;polygon vertex list, of length `count`
@@ -35,11 +39,7 @@ NJS_POLYGON_VTX poly[NUM_VTX] =
 };
 
 // draw polygon
-rjDrawPolygon( poly, NUM_VTX, FALSE );
+rjDrawPolygon( poly, NUM_VTX, FALSE ); // <<<<<<<<
 ```
 ### Related Functions
 - [rjDrawPolygon3DEx](https://github.com/shaddatic/sa2b-render-fix/wiki/rjDrawPolyon3DEx)() Draw 3D non-tex polygon
-- [rjDrawTexture](https://github.com/shaddatic/sa2b-render-fix/wiki/rjDrawTexture)() Draw textured polygon
-- [rjDrawTextureH](https://github.com/shaddatic/sa2b-render-fix/wiki/rjDrawTextureH)() Draw textured polygon with highlight color
-- [rjDrawTextureEx](https://github.com/shaddatic/sa2b-render-fix/wiki/rjDrawTextureEx)() Draw textured polygon
-- [rjDrawTextureHEx](https://github.com/shaddatic/sa2b-render-fix/wiki/rjDrawTextureHEx)() Draw textured polygon with highlight color
