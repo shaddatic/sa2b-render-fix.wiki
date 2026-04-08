@@ -21,9 +21,13 @@
 - [rjDrawQuadTextureEx](https://github.com/shaddatic/sa2b-render-fix/wiki/rjDrawQuadTextureEx)
 ## Other Info
 ### Types
+- [NJS_TEXLIST](https://github.com/shaddatic/sa2b-render-fix/wiki/NJS_TEXLIST)
 - [NJS_POLYGON_VTX](https://github.com/shaddatic/sa2b-render-fix/wiki/NJS_POLYGON_VTX)
 - [NJS_TEXTURE_VTX](https://github.com/shaddatic/sa2b-render-fix/wiki/NJS_TEXTURE_VTX)
 - [NJS_TEXTUREH_VTX](https://github.com/shaddatic/sa2b-render-fix/wiki/NJS_TEXTUREH_VTX)
+- [NJS_SPRITE](https://github.com/shaddatic/sa2b-render-fix/wiki/NJS_SPRITE)
+- [NJS_QUAD_TEXTURE](https://github.com/shaddatic/sa2b-render-fix/wiki/NJS_QUAD_TEXTURE)
+- [NJS_QUAD_TEXTURE_EX](https://github.com/shaddatic/sa2b-render-fix/wiki/NJS_QUAD_TEXTURE_EX)
 ### Disambiguation
 - [Hardware Units](https://github.com/shaddatic/sa2b-render-fix/wiki/Hardware-Units)
 - [2D Units](https://github.com/shaddatic/sa2b-render-fix/wiki/2D-Units)
