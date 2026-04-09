@@ -1,6 +1,13 @@
 ## Home
 - [Home](https://github.com/shaddatic/sa2b-render-fix/wiki)
+## Features
+### Core Rendering
+- [Specular Highlights](https://github.com/shaddatic/sa2b-render-fix/wiki/Specular-Highlights)
 ## API
+### Ninja
+- [rjSetCurrentContext](https://github.com/shaddatic/sa2b-render-fix/wiki/rjSetCurrentContext)
+- [rjGetSystemAttr](https://github.com/shaddatic/sa2b-render-fix/wiki/rjGetSystemAttr)
+- [rjSetSystemAttr](https://github.com/shaddatic/sa2b-render-fix/wiki/rjSetSystemAttr)
 ### Ninja Draw
 - [rjDrawPolygon](https://github.com/shaddatic/sa2b-render-fix/wiki/rjDrawPolygon)
 - [rjDrawTexture](https://github.com/shaddatic/sa2b-render-fix/wiki/rjDrawTexture)
@@ -32,3 +39,4 @@
 - [Hardware Units](https://github.com/shaddatic/sa2b-render-fix/wiki/Hardware-Units)
 - [2D Units](https://github.com/shaddatic/sa2b-render-fix/wiki/2D-Units)
 - [3D Units](https://github.com/shaddatic/sa2b-render-fix/wiki/3D-Units)
+- [View Units](https://github.com/shaddatic/sa2b-render-fix/wiki/View-Units)
