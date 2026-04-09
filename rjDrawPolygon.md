@@ -33,8 +33,8 @@ NJS_POLYGON_VTX poly[NUM_VTX] =
 {
   //      x,     y,     z,    col (ARGB)
   [0] = { 288.f, 208.f, 0.5f, 0xFFFFFFFF }, // top left, white
-  [1] = { 352.f, 272.f, 0.5f, 0xFFFF0000 }, // bottom left, red
-  [2] = { 288.f, 208.f, 0.5f, 0xFF00FF00 }, // top right, green
+  [1] = { 288.f, 272.f, 0.5f, 0xFFFF0000 }, // bottom left, red
+  [2] = { 352.f, 208.f, 0.5f, 0xFF00FF00 }, // top right, green
   [3] = { 352.f, 272.f, 0.5f, 0xFF0000FF }, // bottom right, blue
 };
 
