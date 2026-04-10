@@ -32,7 +32,7 @@ No return value.
 ## Description
 Draw a sprite in [2D space](https://github.com/shaddatic/sa2b-render-fix/wiki/2D-Units).
 ## Example
-This example will draw a 64x64, opaque, sprite in the center of the screen rotated by 90 degrees. It uses two frames of animation, and flips between them with every draw pass.
+This example will draw a 64x64, opaque, sprite in the center of the screen at 10 meters away, and rotated by 90 degrees. It uses two frames of animation, and flips between them with every draw pass.
 ```c
 #define NUM_TEXANIM 2
 
