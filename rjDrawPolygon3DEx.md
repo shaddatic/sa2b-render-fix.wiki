@@ -24,7 +24,7 @@ Draw a non-textured polygon with '**n**' vertexes in [3D units](https://github.c
 
 The vertex list is in triangle strip format.
 ## Example
-This example will draw a 64x64, opaque, multi-colored polygon in the center of the world, facing upwards (+Y). This example's comments assumes the camera is looking down the -Z axis.
+This example will draw a 64x64, opaque, multi-colored polygon in the center of the world at Y `+10`. This example's comments assumes the camera is looking down the -Z axis.
 ```c
 #define NUM_VTX 4
 
@@ -38,8 +38,17 @@ NJS_POLYGON_VTX poly[NUM_VTX] =
   [3] = {  32.f, 0.f,  32.f, 0xFF0000FF }, // near right, blue
 };
 
+njPushMatrix( NULL );
+
+// move polygon 1 meter upwards in world space
+njTranslate( NULL, 0.f, 10.f, 0.f );
+
+// ... any other wanted matrix translations
+
 // draw polygon
 rjDrawPolygon3DEx( poly, NUM_VTX, FALSE ); // <<<<<<<<
+
+njPopMatrix( 1 );
 ```
 ## Related Functions
 - [rjDrawPolygon](https://github.com/shaddatic/sa2b-render-fix/wiki/rjDrawPolyon3DEx)() Draw a non-tex polygon
