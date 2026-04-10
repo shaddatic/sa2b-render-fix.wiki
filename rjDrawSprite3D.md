@@ -31,7 +31,7 @@ No return value.
 ## Description
 Draw a sprite in [3D space](https://github.com/shaddatic/sa2b-render-fix/wiki/3D-Units).
 ## Example
-This example will draw a 64x64, opaque, sprite in the center of the world at Y `+10` that always faces the screen. It uses two frames of animation, and flips between them with every draw pass.
+This example will draw a 64x64, opaque, sprite in the center of the world at Y `+10`. It is rotated by 90 degrees and always faces the screen. It uses two frames of animation, and flips between them with every draw pass.
 ```c
 #define NUM_TEXANIM 2
 
