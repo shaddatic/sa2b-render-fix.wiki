@@ -24,7 +24,7 @@ Draw a textured polygon with '**n**' vertexes in [3D units](https://github.com/s
 
 The vertex list is in triangle strip format.
 ## Example
-This example will draw a 64x64, opaque, multi-colored polygon in the center of the world, facing upwards (+Y). It uses texture index `0` in a defined texlist, and has a white highlight color on its right edge. This example's comments assumes the camera is looking down the -Z axis.
+This example will draw a 64x64, opaque, multi-colored polygon in the center of the world at Y `+10`. It uses a texture index of `0` in a defined texlist, and has a white highlight color on its right edge. This example's comments assumes the camera is looking down the -Z axis.
 ```c
 #define NUM_VTX 4
 #define NUM_TEX 0
@@ -41,7 +41,8 @@ NJS_TEXTUREH_VTX poly[NUM_VTX] =
 
 njPushMatrix( NULL );
 
-// ... any wanted matrix translations
+// move polygon 1 meter upwards in world space
+njTranslate( NULL, 0.f, 10.f, 0.f );
 
 // set the texture
 rjSetTexture( &texlist );
