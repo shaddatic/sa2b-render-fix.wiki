@@ -86,3 +86,6 @@ rjQuadTextureEnd();
 - [rjSetQuadTextureColor](https://github.com/shaddatic/sa2b-render-fix/wiki/rjSetQuadTextureColor)() Set the only the quad color
 - [rjSetQuadTextureHColor](https://github.com/shaddatic/sa2b-render-fix/wiki/rjSetQuadTextureHColor)() Set the only the quad color and quad highlight color
 - [rjDrawQuadTexture](https://github.com/shaddatic/sa2b-render-fix/wiki/rjDrawQuadTexture)() Draw a basic, rectangle quad texture
+## History
+- [1.5.3.0](https://github.com/shaddatic/sa2b-render-fix/releases/tag/v1.5.3):
+  - Introduced
