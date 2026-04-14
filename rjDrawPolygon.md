@@ -31,15 +31,18 @@ This example will draw a 64x64, opaque, multi-colored polygon in the center of t
 // set vertex list
 NJS_POLYGON_VTX poly[NUM_VTX] = 
 {
-  //      x,     y,     z,    col (ARGB)
-  [0] = { 288.f, 208.f, 0.5f, 0xFFFFFFFF }, // top left, white
-  [1] = { 288.f, 272.f, 0.5f, 0xFFFF0000 }, // bottom left, red
-  [2] = { 352.f, 208.f, 0.5f, 0xFF00FF00 }, // top right, green
-  [3] = { 352.f, 272.f, 0.5f, 0xFF0000FF }, // bottom right, blue
+    // x,    y,     z,    col (ARGB)
+    { 288.f, 208.f, 0.5f, 0xFFFFFFFF }, // top left, white
+    { 288.f, 272.f, 0.5f, 0xFFFF0000 }, // bottom left, red
+    { 352.f, 208.f, 0.5f, 0xFF00FF00 }, // top right, green
+    { 352.f, 272.f, 0.5f, 0xFF0000FF }, // bottom right, blue
 };
 
 // draw polygon
 rjDrawPolygon( poly, NUM_VTX, FALSE ); // <<<<<<<<
 ```
-### Related Functions
+## Related Functions
 - [rjDrawPolygon3DEx](https://github.com/shaddatic/sa2b-render-fix/wiki/rjDrawPolyon3DEx)() Draw 3D non-tex polygon
+## History
+- [1.5.0.0](https://github.com/shaddatic/sa2b-render-fix/releases/tag/v1.5):
+  - Introduced to the 'Ninja Draw' API module
