@@ -6,6 +6,10 @@ typedef struct
 }
 NJS_SYS_ATTR;
 ```
+### Ninja
+```c
+typedef Sint8 NJS_SYS_ATTR[64];
+```
 ## Members
 #### Sint8 `attr`[64]
 &emsp;Opaque Ninja context buffer
